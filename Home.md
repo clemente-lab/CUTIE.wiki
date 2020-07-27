@@ -33,7 +33,7 @@ Table of contents
 
 The following figure shows CUTIE's workflow.
 
-[[/images/F1b.png|CUTIE Workflow]]
+[[/images/F1c.png|CUTIE Workflow]]
 
 ------------------------------------------------------------------------
 
