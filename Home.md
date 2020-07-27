@@ -133,7 +133,7 @@ their string identifiers.
 contains more detailed information regarding each pairwise correlation. Examining the file for this example, we have
 the following headers:
 
-```var1_index  var2_index  pvalues correlations    r2vals  indicators  TP_rev_indicators   FP_rev_indicators   extreme_p   extreme_r   p_ratio r2_ratio    ['cutie_1pc']   ['cookd']   ['dffits']  ['dsr'] ['cutie_1pc', 'cookd']  ['cutie_1pc', 'dffits'] ['cutie_1pc', 'dsr']    ['cookd', 'dffits'] ['cookd', 'dsr']    ['dffits', 'dsr']   ['cutie_1pc', 'cookd', 'dffits']    ['cutie_1pc', 'cookd', 'dsr']   ['cutie_1pc', 'dffits', 'dsr']  ['cookd', 'dffits', 'dsr']  ['cutie_1pc', 'cookd', 'dffits', 'dsr']```
+[[/images/summary_headers.png|Summary DF headers]]
 
 - Each row in the dataframe represents a pairwise correlation.
 - `var1_index` and `var2_index` denote the indicies (0-indexed) of the variables for a given pairwise correlation.
