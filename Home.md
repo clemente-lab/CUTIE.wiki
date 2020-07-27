@@ -126,9 +126,9 @@ Additionally, modify the working directory to `<install_path>/CUTIE/demos/otu_me
 CUTIE's output includes a variety of diagnostic features aimed at elucidating sources of outllier bias behind
 pairwise correlations in a given dataset. From the tutorial above, you should see the following:
 
-- A log file, <log.txt>, which indicates what CUTIE has parsed; information is included such as # of variables, samples, and
+1. A log file, <log.txt>, which indicates what CUTIE has parsed; information is included such as # of variables, samples, and
 their string identifiers.
-- A directory `data_processing` with 4 txt files: (1) `counter_samp_number_resample1.txt`, indicating the number of CUTIE's
+2. A directory `data_processing` with 4 txt files: (1) `counter_samp_number_resample1.txt`, indicating the number of CUTIE's
 (FP) to which each sample contributes, (2, 3) `counter_var1_number_resample1.txt` and `counter_var1_number_resample2.txt`, the analogous files for dataframe1 (otu) and dataframe2 (metabolite), and finally (4) `summary_df_resample_1.txt`, which
 contains more detailed information regarding each pairwise correlation. Examining the file for this example, we have
 the following headers:
@@ -144,17 +144,13 @@ the following headers:
 - `p_ratio` and `r2_ratio` represent the ratio between the most extreme p and r-squared value and the original value.
 - The bracket/list values represent areas on a venn-diagram and only appear because corr_compare was set to True in the original config. Here, a value can be 0, 1 or -1 for a given correlation; 0 denotes that correlation was never assessed (never significant), -1 if that correlation is a FP as considered by the metrics in that region (e.g. a -1 under `['cookd','dffits','dsr']` would indicate that correlation was a false positive to those three metrics, but not CUTIE) and 1 otherwise.
 
-- graphs contains a variety of exploratory visualizations
+3. A `graphs` directory, containing a variety of exploratory visualizations:
 
-`true_corr_rev_<class>_<k>_<n>_revsign` such as `true_corr_rev_TP_1_0_revsign` and similarly named folders contain randomly sampled scatterplots from correlations classified as True POsitives and exhibit a sign-reversal; k indicates # of points being resampled (here k = 1) and n denotes the number of scatterplots in this class (here n = 0).
-
-folders such as `<metrics>_<class>_<k>_<n>` such as `['cutie_1pc', 'dsr']_TP_1_165` and `['cutie_1pc', 'dsr']_FP_1_0` indicate the number of correlations belonging to that class according to such metrics (e.g. 165 correlations were flagged as TP by CUTIE and DSR but not by any other metric.
-
-plots such as `sample_corr_<metrics>_<class>_<k>.pdf` e.g. `sample_corr_['cutie_1pc', 'cookd', 'dffits', 'dsr']_FP_1.pdf` indicate the distribution of sample correlation coefficients in set of FP correlations as flagged by all four metrics combined.
-
-plots such as `<class>_<k>_pvalues.pdf`, `<class>_<k>_log_fold_values`, or `<class>_<k>_log_pvalues` indicate the distribution of those parameters in a given class with k points resampled.
-
-the set of three plots, `counter_samp_number_resample1.pdf`, `counter_var1_number_resample1.pdf` and `counter_var2_number_resample1.pdf` all plot the distribution from the datafarmes in data_processing, i.e. the number of CUTIEs (FPs) to which each sample or variable contributes.
+- `true_corr_rev_<class>_<k>_<n>_revsign` such as `true_corr_rev_TP_1_0_revsign` and similarly named folders contain randomly sampled scatterplots from correlations classified as True POsitives and exhibit a sign-reversal; k indicates # of points being resampled (here k = 1) and n denotes the number of scatterplots in this class (here n = 0).
+- folders such as `<metrics>_<class>_<k>_<n>` such as `['cutie_1pc', 'dsr']_TP_1_165` and `['cutie_1pc', 'dsr']_FP_1_0` indicate the number of correlations belonging to that class according to such metrics (e.g. 165 correlations were flagged as TP by CUTIE and DSR but not by any other metric.
+- plots such as `sample_corr_<metrics>_<class>_<k>.pdf` e.g. `sample_corr_['cutie_1pc', 'cookd', 'dffits', 'dsr']_FP_1.pdf` indicate the distribution of sample correlation coefficients in set of FP correlations as flagged by all four metrics combined.
+- plots such as `<class>_<k>_pvalues.pdf`, `<class>_<k>_log_fold_values`, or `<class>_<k>_log_pvalues` indicate the distribution of those parameters in a given class with k points resampled.
+- the set of three plots, `counter_samp_number_resample1.pdf`, `counter_var1_number_resample1.pdf` and `counter_var2_number_resample1.pdf` all plot the distribution from the datafarmes in data_processing, i.e. the number of CUTIEs (FPs) to which each sample or variable contributes.
 
 
 
