@@ -34,7 +34,7 @@ Table of contents
 The following figure shows CUTIE's workflow.
 !['Example Rig Presets'](https://raw.githubusercontent.com/wiki/schroef/extra-image-list/images/extra-image-list.jpg?v26-09-2018)
 
-!['CUTIE Workflow'](https://github.com/clemente-lab/CUTIE/demos/CUTIE.wiki/images/F1b.pdf)
+!['CUTIE Workflow'](https://github.com/clemente-lab/CUTIE.wiki/images/F1b.pdf)
 [![F1b.pdf]('https://github.com/clemente-lab/CUTIE/demos/CUTIE.wiki/images/F1b.pdf)]('https://github.com/clemente-lab/CUTIE/demos/CUTIE.wiki/images/F1b.pdf)
 [[/images/F1b.pdf]]
 
