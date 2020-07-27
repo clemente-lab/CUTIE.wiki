@@ -33,15 +33,7 @@ Table of contents
 
 The following figure shows CUTIE's workflow.
 
-
-[[/images/F1b.pdf|ALT TEXT]]
-[[/images/F1b.jpg|ALT TEXT]]
-
-!['Example Rig Presets'](https://raw.githubusercontent.com/wiki/schroef/extra-image-list/images/extra-image-list.jpg?v26-09-2018)
-
-!['CUTIE Workflow'](https://github.com/clemente-lab/CUTIE.wiki/images/F1b.pdf)
-[![F1b.pdf]('https://github.com/clemente-lab/CUTIE/demos/CUTIE.wiki/images/F1b.pdf)]('https://github.com/clemente-lab/CUTIE/demos/CUTIE.wiki/images/F1b.pdf)
-[[/images/F1b.pdf]]
+[[/images/F1b.png|CUTIE Workflow]]
 
 ------------------------------------------------------------------------
 
@@ -171,6 +163,5 @@ the set of three plots, `counter_samp_number_resample1.pdf`, `counter_var1_numbe
 Notes
 -----
 
--   In case of any issue with any tool, please feel free post it
-    in [bioBakery Support Forum](http://forum.biobakery.org/).
--   [Source code repository](https://github.com/biobakery)
+-   Generation of paper figures in Python and R can be found in the [cutie-analysis repo](https://github.com/clemente-lab/cutie-analysis).
+-   [CUTIE source code repository](https://github.com/clemente-lab/CUTIE)
