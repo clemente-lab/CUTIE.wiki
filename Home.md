@@ -37,7 +37,7 @@ The following figure shows CUTIE's workflow.
 
 ------------------------------------------------------------------------
 
-## **1. Installation **
+## **1. Installation**
 
 ## Dependencies ##
 ---
