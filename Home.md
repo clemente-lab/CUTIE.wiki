@@ -34,6 +34,7 @@ Table of contents
 The following figure shows CUTIE's workflow.
 
 [![F1b.pdf]('https://github.com/clemente-lab/CUTIE/demos/CUTIE.wiki/images/F1b.pdf)]('https://github.com/clemente-lab/CUTIE/demos/CUTIE.wiki/images/F1b.pdf)
+[[/images/F1b.pdf]]
 
 ------------------------------------------------------------------------
 
