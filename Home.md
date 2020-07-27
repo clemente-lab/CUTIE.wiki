@@ -22,9 +22,9 @@ kbu314@gmail.com.
 
 Table of contents
 - [**Overview**](#overview)
-- [**1. Installation**](#1-lefse--galaxy-)
-- [**2. Tutorial**](#2-lefse--conda-docker-vm-)
-- [**3. Interpreting Results**](#3-visualization)
+- [**1. Installation**](#1-Installation)
+- [**2. Tutorial**](#2-Tutorial)
+- [**3. Interpreting Results**](#3-Interpreting-Results-)
 - [**Notes**](#notes)
 
 ------------------------------------------------------------------------
@@ -128,6 +128,7 @@ pairwise correlations in a given dataset. From the tutorial above, you should se
 
 1. A log file, <log.txt>, which indicates what CUTIE has parsed; information is included such as # of variables, samples, and
 their string identifiers.
+
 2. A directory `data_processing` with 4 txt files: (1) `counter_samp_number_resample1.txt`, indicating the number of CUTIE's
 (FP) to which each sample contributes, (2, 3) `counter_var1_number_resample1.txt` and `counter_var1_number_resample2.txt`, the analogous files for dataframe1 (otu) and dataframe2 (metabolite), and finally (4) `summary_df_resample_1.txt`, which
 contains more detailed information regarding each pairwise correlation. Examining the file for this example, we have
