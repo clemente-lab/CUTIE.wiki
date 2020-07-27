@@ -113,7 +113,7 @@ taxanomic identifiers as rows) while the metabolite data is stored in tidy forma
 
 
 
-## Example usage ##
+## OTU-metabolite correlations ##
 ---
 1. Modify the config file `CUTIE/demos/tutorial_config.ini` so that the fields under [input] match `samp_var1_fp: <install_path>/CUTIE/demos/data/otu_table.tsv` and `samp_var2_fp: <install_path>/CUTIE/demos/metabolite_table.tsv`.
 Additionally, modify the working directory to `<install_path>/CUTIE/demos/otu_metabolite_tutorial/`.
@@ -157,7 +157,6 @@ plots such as `<class>_<k>_pvalues.pdf`, `<class>_<k>_log_fold_values`, or `<cla
 the set of three plots, `counter_samp_number_resample1.pdf`, `counter_var1_number_resample1.pdf` and `counter_var2_number_resample1.pdf` all plot the distribution from the datafarmes in data_processing, i.e. the number of CUTIEs (FPs) to which each sample or variable contributes.
 
 
-[![hmp\_aerobiosis\_small.cladogram.png](https://github.com/biobakery/biobakery/blob/master/images/2429145998-hmp_aerobiosis_small.cladogram.png)](https://github.com/biobakery/biobakery/blob/master/images/2429145998-hmp_aerobiosis_small.cladogram.png)
 
 ------------------------------------------------------------------------
 
