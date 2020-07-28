@@ -237,7 +237,7 @@ the following headers:
 ## Graphs ##
 ---
 
-A `graphs` directory, containing a variety of exploratory visualizations:
+The `graphs` directory contains a variety of exploratory visualizations:
 
 - `false_corr_FP_1_1541` indicates that when removing k = 1 points, 1541 correlations were flagged as false positives. An eample is shown below; the orange point(s) indicate that removal of that point induces a loss in significance. The title of the plot
 includes information such as the original p value (1.77e-02), the worst p-value obtained upon removal of a point (8.71e-02), and
