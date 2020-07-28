@@ -168,10 +168,10 @@ that were parsed.
 
 The next set of lines delves into the contents of the parsing:
 
-`There are 28 samples
-The first 3 samples are ['101019AB.N.1.RL', '110228CJ.N.1.RL', '110314CS.N.1.RL']
-The first 3 var1 are ['k__Archaea;p__Crenarchaeota;c__Thaumarchaeota;o__Cenarchaeales;f__Cenarchaeaceae;g__', 'k__Archaea;p__Crenarchaeota;c__Thaumarchaeota;o__Cenarchaeales;f__Cenarchaeaceae;g__Nitrosopumilus', 'k__Archaea;p__Crenarchaeota;c__Thaumarchaeota;o__Cenarchaeales;f__SAGMA-X;g__']
-The first 3 var2 are ['glutamic_acid', 'glycine', 'alanine']`
+`There are 28 samples`
+`The first 3 samples are ['101019AB.N.1.RL', '110228CJ.N.1.RL', '110314CS.N.1.RL']`
+`The first 3 var1 are ['k__Archaea;p__Crenarchaeota;c__Thaumarchaeota;o__Cenarchaeales;f__Cenarchaeaceae;g__', 'k__Archaea;p__Crenarchaeota;c__Thaumarchaeota;o__Cenarchaeales;f__Cenarchaeaceae;g__Nitrosopumilus', 'k__Archaea;p__Crenarchaeota;c__Thaumarchaeota;o__Cenarchaeales;f__SAGMA-X;g__']`
+`The first 3 var2 are ['glutamic_acid', 'glycine', 'alanine']`
 
 Here we can see that 28 samples were obtained in the intersection of the two input dataframes (this number
 may be lower if sample identifiers do not match). The first 3 sample names and variable names for each dataframe are provided;
@@ -179,11 +179,11 @@ here we can confirm that the first dataframe (var1) has bacteria, while the seco
 
 The next set of lines provides basic descriptors of the statistics:
 
-`The parameter chosen was p
-The statistic chosen was kendall
-The type of mc correction used was nomc
-The threshold value was 0.05
-The length of initial_corr is 2113`
+`The parameter chosen was p`
+`The statistic chosen was kendall`
+`The type of mc correction used was nomc`
+`The threshold value was 0.05`
+`The length of initial_corr is 2113`
 
 The parameter chosen will be p or r depending on whether you wish to use p-value or r-value as a threshold criterion for
 deciding whether a correlation is a CUTIE (FP) or not; the statistic here was kendall (indicating TP/FP using kendall
@@ -204,10 +204,10 @@ that if you were to use CUTIE, you would identify 1971 correlations overall as F
 as FP using other methods, some unique to CUTIE).
 
 The next set of lines are specific to CUTIE only and pertain to the statistic chosen:
-`The number of false correlations for 1 is 1541
-The number of true correlations for 1 is 572
-The number of reversed correlations for TP/FN1 is 0
-The number of reversed correlations for FP/TN1 is 0`
+`The number of false correlations for 1 is 1541`
+`The number of true correlations for 1 is 572`
+`The number of reversed correlations for TP/FN1 is 0`
+`The number of reversed correlations for FP/TN1 is 0`
 
 Here, 1541 correlations were tagged as FP out of 2113, while 572 were labeled TP. The number of reverse sign correlations are
 0 among both the 'true' correlations (TP) and 'false' correlations (FP). If the statistic were rkendall (i.e. running CUTIE
