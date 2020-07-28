@@ -204,6 +204,7 @@ that if you were to use CUTIE, you would identify 1971 correlations overall as F
 as FP using other methods, some unique to CUTIE).
 
 The next set of lines are specific to CUTIE only and pertain to the statistic chosen:
+
 `The number of false correlations for 1 is 1541`\
 `The number of true correlations for 1 is 572`\
 `The number of reversed correlations for TP/FN1 is 0`\
