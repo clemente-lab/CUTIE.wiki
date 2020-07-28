@@ -150,16 +150,16 @@ First, we examine the log file, located directly at
 
 The first set of lines provides basic information about the input files:
 
-`Begin logging at 2020-07-28T11:32:10.976256
-The original command was -i kevin_config.ini
-The input_config_fp md5 was 72c25a25ceda371c8160b845e06b0c75
-The length of variables for file 2 is 83
-The number of samples for file 2 is 28
-The md5 of samp_var2 was 0b3b01be6d64565ba589e63680cdea46
-The length of variables for file 1 is 897
-The number of samples for file 1 is 28
-The md5 of samp_var1 was c1a93eeee6660b7228a5e2a32a5a4f7f
-`
+`Begin logging at 2020-07-28T11:32:10.976256`\
+`The original command was -i kevin_config.ini`\
+`The input_config_fp md5 was 72c25a25ceda371c8160b845e06b0c75`\
+`The length of variables for file 2 is 83`\
+`The number of samples for file 2 is 28`\
+`The md5 of samp_var2 was 0b3b01be6d64565ba589e63680cdea46`\
+`The length of variables for file 1 is 897`\
+`The number of samples for file 1 is 28`\
+`The md5 of samp_var1 was c1a93eeee6660b7228a5e2a32a5a4f7f`
+
 
 We see the timestamp of logging and the original config file name. The MD5 of the
 config as well as the dataframe files are shown to check for differences between files
@@ -168,9 +168,9 @@ that were parsed.
 
 The next set of lines delves into the contents of the parsing:
 
-`There are 28 samples`
-`The first 3 samples are ['101019AB.N.1.RL', '110228CJ.N.1.RL', '110314CS.N.1.RL']`
-`The first 3 var1 are ['k__Archaea;p__Crenarchaeota;c__Thaumarchaeota;o__Cenarchaeales;f__Cenarchaeaceae;g__', 'k__Archaea;p__Crenarchaeota;c__Thaumarchaeota;o__Cenarchaeales;f__Cenarchaeaceae;g__Nitrosopumilus', 'k__Archaea;p__Crenarchaeota;c__Thaumarchaeota;o__Cenarchaeales;f__SAGMA-X;g__']`
+`There are 28 samples`\
+`The first 3 samples are ['101019AB.N.1.RL', '110228CJ.N.1.RL', '110314CS.N.1.RL']`\
+`The first 3 var1 are ['k__Archaea;p__Crenarchaeota;c__Thaumarchaeota;o__Cenarchaeales;f__Cenarchaeaceae;g__', 'k__Archaea;p__Crenarchaeota;c__Thaumarchaeota;o__Cenarchaeales;f__Cenarchaeaceae;g__Nitrosopumilus', 'k__Archaea;p__Crenarchaeota;c__Thaumarchaeota;o__Cenarchaeales;f__SAGMA-X;g__']`\
 `The first 3 var2 are ['glutamic_acid', 'glycine', 'alanine']`
 
 Here we can see that 28 samples were obtained in the intersection of the two input dataframes (this number
@@ -179,10 +179,10 @@ here we can confirm that the first dataframe (var1) has bacteria, while the seco
 
 The next set of lines provides basic descriptors of the statistics:
 
-`The parameter chosen was p`
-`The statistic chosen was kendall`
-`The type of mc correction used was nomc`
-`The threshold value was 0.05`
+`The parameter chosen was p`\
+`The statistic chosen was kendall`\
+`The type of mc correction used was nomc`\
+`The threshold value was 0.05`\
 `The length of initial_corr is 2113`
 
 The parameter chosen will be p or r depending on whether you wish to use p-value or r-value as a threshold criterion for
@@ -204,9 +204,9 @@ that if you were to use CUTIE, you would identify 1971 correlations overall as F
 as FP using other methods, some unique to CUTIE).
 
 The next set of lines are specific to CUTIE only and pertain to the statistic chosen:
-`The number of false correlations for 1 is 1541`
-`The number of true correlations for 1 is 572`
-`The number of reversed correlations for TP/FN1 is 0`
+`The number of false correlations for 1 is 1541`\
+`The number of true correlations for 1 is 572`\
+`The number of reversed correlations for TP/FN1 is 0`\
 `The number of reversed correlations for FP/TN1 is 0`
 
 Here, 1541 correlations were tagged as FP out of 2113, while 572 were labeled TP. The number of reverse sign correlations are
