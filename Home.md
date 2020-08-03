@@ -61,7 +61,7 @@ CUTIE is written for python 3.7 and requires the following packages
 3. Create a conda environment for CUTIE: `conda create -n 'cutie' python=3.7 click numpy pandas statsmodels scipy matplotlib seaborn py pytest`
 4. Activate the conda environment: `conda activate cutie`
 5. Install dependencies: `conda install -c anaconda click numpy pandas statsmodels scipy matplotlib seaborn py pytest`
-6. In CUTIE's install directory, run: `python3 setup.py install --prefix=<your_install_directory`. You may need to set your `$PYTHONPATH` variable accordingly, e.g. `export PYTHONPATH=/Users/<user>/tools/sandbox/lib/python3.7/site-packages/` then `Python setup.py install  --prefix=/Users/<user>/tools/sandbox/`
+6. In CUTIE's install directory, run: `python3 setup.py install`
 
 ### Usage ###
 ---
@@ -133,8 +133,7 @@ Additionally, modify the working directory to `<install_path>/CUTIE/demos/otu_me
 CUTIE's output includes a variety of diagnostic features aimed at elucidating sources of outllier bias behind
 pairwise correlations in a given dataset. From the tutorial above, you should see the following:
 
-1. A log file, <log.txt>, which indicates what CUTIE has parsed; information is included such as # of variables, samples, and
-their string identifiers.
+1. A log file, <timestamp_log.txt>, which indicates what CUTIE has parsed; information is included such as # of variables, samples, and their string identifiers.
 
 2. A directory `data_processing` with dataframe txt files summarizing the results of CUTIE.
 
@@ -151,7 +150,7 @@ First, we examine the log file, located directly at
 The first set of lines provides basic information about the input files:
 
 `Begin logging at 2020-07-28T11:32:10.976256`\
-`The original command was -i kevin_config.ini`\
+`The original command was -i config.ini`\
 `The input_config_fp md5 was 72c25a25ceda371c8160b845e06b0c75`\
 `The length of variables for file 2 is 83`\
 `The number of samples for file 2 is 28`\
