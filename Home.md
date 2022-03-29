@@ -7,7 +7,7 @@ the [Clemente Lab](https://github.com/clemente-lab). CUTIE is implemented in Pyt
 
 **If you use CUTIE in your work, please cite the paper:**
 
-(TBD)
+Bu, K., Wallach, D. S., Wilson, Z., Shen, N., Segal, L. N., Bagiella, E., & Clemente, J. C. (2022). Identifying correlations driven by influential observations in large datasets. Briefings in Bioinformatics, 23(1). doi:10.1093/bib/bbab482
 
 **CUTIE**
 =========
@@ -116,7 +116,7 @@ associated with lung inflammation of a Th17 phenotype. Nat Microbiol, 2016. 1: p
 and use CUTIE to classify bacteria-metabolite correlations as TP or FP. The bacterial data
 was obtained from 16S sequencing of bronchoscopy samples, while the metabolome data
 was obtained from the bronchoalveolar lavage fluids. The bacterial data is stored as a tsv OTU-table in conventional untidy format (samples as columns, taxanomic identifiers as rows) while the metabolite data is stored in tidy format
-(samples as rows, variables as columns).
+(samples as rows, variables as columns). Note that the first column (tidy data) or row (untidy data) are the sample names.
 
 
 
