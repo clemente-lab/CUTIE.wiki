@@ -1,7 +1,7 @@
 **Correlations Under The InfluencE (CUTIE)**
 ============================================
 
-Welcome to he CUTIE tutorial and wiki, which will provide software,
+Welcome to the CUTIE tutorial and wiki, which will provide software,
 docuemntation, and tutorials for this statistical resampling method developed by
 the [Clemente Lab](https://github.com/clemente-lab). CUTIE is implemented in Python.
 
