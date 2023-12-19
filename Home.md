@@ -2,7 +2,7 @@
 ============================================
 
 Welcome to the CUTIE tutorial and wiki, which will provide software,
-docuemntation, and tutorials for this statistical resampling method developed by
+documentation, and tutorials for this statistical resampling method developed by
 the [Clemente Lab](https://github.com/clemente-lab). CUTIE is implemented in Python.
 
 **If you use CUTIE in your work, please cite the paper:**
