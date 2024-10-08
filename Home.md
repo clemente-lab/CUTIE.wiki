@@ -99,7 +99,7 @@ fold_value: <integer, default 1>
 corr_compare: <True or False>
 
 [graph]
-graph_bound: <integer, default 30>
+graph_bound: <integer, default 30, upper limit of scatterplots to generate per correlation class>
 fix_axis: <True or False>
 ```
 
